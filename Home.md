@@ -1,0 +1,1 @@
+[gedex/wp-slack](https://github.com/gedex/wp-slack)  
