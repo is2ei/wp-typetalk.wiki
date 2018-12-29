@@ -13,3 +13,4 @@
 
 ## Official tutorials
 [Writing a Plugin](https://codex.wordpress.org/Writing_a_Plugin)  
+[Plugin Unit Tests](https://make.wordpress.org/cli/handbook/plugin-unit-tests/)  
