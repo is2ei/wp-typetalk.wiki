@@ -21,3 +21,6 @@
 
 ## MySQL Docker
 [mysql/mysql-server](https://hub.docker.com/r/mysql/mysql-server/)  
+
+## Trouble shooting
+[Sequre ProでMySQLにログインできない](https://qiita.com/r641ywork/items/7f0ca12ced72363f9448)  
