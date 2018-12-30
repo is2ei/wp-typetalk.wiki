@@ -16,5 +16,8 @@
 [Writing a Plugin](https://codex.wordpress.org/Writing_a_Plugin)  
 [Plugin Unit Tests](https://make.wordpress.org/cli/handbook/plugin-unit-tests/)  
 
+## Tutorials
+[本気で作りたい人向け、WordPressプラグインの作成方法](https://oxynotes.com/?p=9321)    
+
 ## MySQL Docker
 [mysql/mysql-server](https://hub.docker.com/r/mysql/mysql-server/)  
