@@ -6,6 +6,10 @@
 [izuchy/contact-form-7-chatwork](https://github.com/izuchy/contact-form-7-chatwork)  
 [ledsun/post-chatwork-message](https://github.com/ledsun/post-chatwork-message)    
 
+## Tutorials
+[本気で作りたい人向け、WordPressプラグインの作成方法](https://oxynotes.com/?p=9321)    
+[WordPressプラグインを公式プラグインディレクトリへ追加する方法](https://oxynotes.com/?p=9436)    
+
 ## PHP unit testing
 [PHPUnit – The PHP Testing Framework](https://phpunit.de/)  
 [PHPUnitの使い方まとめ2016](https://qiita.com/t_ishida/items/694b2356ed23a8d89295)  
@@ -17,10 +21,6 @@
 ## Official tutorials
 [Writing a Plugin](https://codex.wordpress.org/Writing_a_Plugin)  
 [Plugin Unit Tests](https://make.wordpress.org/cli/handbook/plugin-unit-tests/)  
-
-## Tutorials
-[本気で作りたい人向け、WordPressプラグインの作成方法](https://oxynotes.com/?p=9321)    
-[WordPressプラグインを公式プラグインディレクトリへ追加する方法](https://oxynotes.com/?p=9436)    
 
 ## MySQL Docker
 [mysql/mysql-server](https://hub.docker.com/r/mysql/mysql-server/)  
