@@ -8,9 +8,10 @@
 
 ## Tutorials
 [本気で作りたい人向け、WordPressプラグインの作成方法](https://oxynotes.com/?p=9321)    
-[WordPressプラグインを公式プラグインディレクトリへ追加する方法](https://oxynotes.com/?p=9436)  
 [WordPressプラグインの仕組みとクラスを利用したより実践的な解説](https://oxynotes.com/?p=9338)  
 [WordPressのプラグインでデータベースを作成・削除・アップデートする方法](https://oxynotes.com/?p=9362)  
+[WordPressプラグイン用の設定を追加する方法](https://oxynotes.com/?p=9384)  
+[WordPressプラグインを公式プラグインディレクトリへ追加する方法](https://oxynotes.com/?p=9436)  
 
 ## PHP unit testing
 [PHPUnit – The PHP Testing Framework](https://phpunit.de/)  
