@@ -9,6 +9,9 @@ Thanks for visiting! Unfortunately, there is no user reference here. 🌝
 | --------- | ------ |
 | [Slack](https://wordpress.org/plugins/slack/) | [gedex/wp-slack](https://github.com/gedex/wp-slack) |
 | [Slack Notifications by dorzki](https://wordpress.org/plugins/dorzki-notifications-to-slack/) | [dorzki/Slack-Notifications](https://github.com/dorzki/Slack-Notifications) |
+| [Rock The Slackbot](https://wordpress.org/plugins/rock-the-slackbot/)  | |
+| [Slack Contact Form 7](https://wordpress.org/plugins/slack-contact-form-7/) | |
+| [Ultimate Slack Notifications](https://wordpress.org/plugins/ultimate-slack-notifications/) | |
 
   
 
