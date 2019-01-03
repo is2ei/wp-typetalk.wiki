@@ -2,8 +2,16 @@ Thanks for visiting! Unfortunately, there is no user reference here. 🌝
 
 ## Plugin examples
 [wp-cli/sample-plugin](https://github.com/wp-cli/sample-plugin)  
-[gedex/wp-slack](https://github.com/gedex/wp-slack)  
-[dorzki/Slack-Notifications](https://github.com/dorzki/Slack-Notifications)  
+
+### Slack
+
+| WordPress | GitHub |
+| --------- | ------ |
+| [Slack](https://wordpress.org/plugins/slack/) | [gedex/wp-slack](https://github.com/gedex/wp-slack) |
+| [Slack Notifications by dorzki](https://wordpress.org/plugins/dorzki-notifications-to-slack/) | [dorzki/Slack-Notifications](https://github.com/dorzki/Slack-Notifications) |
+
+  
+
 [rspraymond/wp-discord](https://github.com/rspraymond/wp-discord)  
 [izuchy/contact-form-7-chatwork](https://github.com/izuchy/contact-form-7-chatwork)  
 [ledsun/post-chatwork-message](https://github.com/ledsun/post-chatwork-message)    
