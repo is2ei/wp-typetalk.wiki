@@ -1,3 +1,5 @@
+Thanks for visiting! Unfortunately, there is no user reference here. 🌝 
+
 ## Plugin examples
 [wp-cli/sample-plugin](https://github.com/wp-cli/sample-plugin)  
 [gedex/wp-slack](https://github.com/gedex/wp-slack)  
