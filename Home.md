@@ -12,6 +12,7 @@ Thanks for visiting! Unfortunately, there is no user reference here. 🌝
 | [Rock The Slackbot](https://wordpress.org/plugins/rock-the-slackbot/)  | |
 | [Slack Contact Form 7](https://wordpress.org/plugins/slack-contact-form-7/) | |
 | [Ultimate Slack Notifications](https://wordpress.org/plugins/ultimate-slack-notifications/) | |
+| [Slackr](https://wordpress.org/plugins/newheap-integration-for-slack/) | |
 
   
 
