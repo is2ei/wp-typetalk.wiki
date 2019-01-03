@@ -27,7 +27,7 @@ Thanks for visiting! Unfortunately, there is no user reference here. 🌝
 ### Telegram
 | WordPress | GitHub |
 | --------- | ------ |
-| [WP Telegram (Auto Post and Notifications)](https://wordpress.org/plugins/wptelegram/) | |
+| [WP Telegram (Auto Post and Notifications)](https://wordpress.org/plugins/wptelegram/) | N/A |
 
 ## Tutorials
 [本気で作りたい人向け、WordPressプラグインの作成方法](https://oxynotes.com/?p=9321)    
