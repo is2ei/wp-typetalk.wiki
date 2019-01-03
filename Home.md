@@ -24,6 +24,11 @@ Thanks for visiting! Unfortunately, there is no user reference here. 🌝
 | --------- | ------ |
 | [WP Discord Post](https://wordpress.org/plugins/wp-discord-post/) | |
 
+### Telegram
+| WordPress | GitHub |
+| --------- | ------ |
+| [WP Telegram (Auto Post and Notifications)](https://wordpress.org/plugins/wptelegram/) | |
+
 ## Tutorials
 [本気で作りたい人向け、WordPressプラグインの作成方法](https://oxynotes.com/?p=9321)    
 [WordPressプラグインの仕組みとクラスを利用したより実践的な解説](https://oxynotes.com/?p=9338)  
