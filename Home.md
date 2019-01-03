@@ -19,9 +19,10 @@ Thanks for visiting! Unfortunately, there is no user reference here. 🌝
 | [Post to Chatwork](https://wordpress.org/plugins/post-for-chatwork/) | |
 | [Contact Form 7 with ChatWork](https://wordpress.org/plugins/contact-form-7-with-chatwork/) | |
 
-[rspraymond/wp-discord](https://github.com/rspraymond/wp-discord)  
-[izuchy/contact-form-7-chatwork](https://github.com/izuchy/contact-form-7-chatwork)  
-[ledsun/post-chatwork-message](https://github.com/ledsun/post-chatwork-message)    
+### Discord
+| WordPress | GitHub |
+| --------- | ------ |
+| [WP Discord Post](https://wordpress.org/plugins/wp-discord-post/) | |
 
 ## Tutorials
 [本気で作りたい人向け、WordPressプラグインの作成方法](https://oxynotes.com/?p=9321)    
